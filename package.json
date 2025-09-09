@@ -1,0 +1,27 @@
+{
+  "name": "licensegen",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "bin": {
+    "licensegen": "./src/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "chalk": "^5.6.0",
+    "commander": "^14.0.0",
+    "crypto": "^1.0.1",
+    "figlet": "^1.8.2",
+    "fs": "^0.0.1-security",
+    "inquirer": "^12.9.4",
+    "macaddress": "^0.5.3",
+    "ora": "^8.2.0",
+    "os": "^0.1.2"
+  },
+  "type": "module"
+}
