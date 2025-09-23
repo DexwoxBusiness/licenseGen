@@ -3,7 +3,9 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "javascript-obfuscator src --output dist --compact true --self-defending true --control-flow-flattening true",
+    "generate": "node dist/utils/generateSignature.js"
   },
   "bin": {
     "licensegen": "./src/index.js"
@@ -19,6 +21,7 @@
     "figlet": "^1.8.2",
     "fs": "^0.0.1-security",
     "inquirer": "^12.9.4",
+    "javascript-obfuscator": "^4.1.1",
     "macaddress": "^0.5.3",
     "ora": "^8.2.0",
     "os": "^0.1.2"
